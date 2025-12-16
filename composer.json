@@ -1,0 +1,9 @@
+{
+    "name": "mafioznek/git9",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Mafioznek\\Git9\\": "src/"
+        }
+    }
+}
